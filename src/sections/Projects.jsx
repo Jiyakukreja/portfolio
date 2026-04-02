@@ -2,12 +2,12 @@ import { ArrowUpRight, Github } from "lucide-react";
 import { AnimatedBorderButton } from "@/components/AnimatedBorderButton";
 const projects = [
   {
-    title: "Raahi",
+    title: "Invoice AI",
     description:
-      "A comprehensive taxi booking application built with MERN stack, featuring real-time ride tracking, user authentication, and seamless booking experience.",
-    image: "/projects/project1.png",
-    tags: ["MongoDB", "Express", "React", "Node.js"],
-    link: "#",
+      "A scalable invoice management system built with React (Vite), Node.js, and Express.js. It includes RESTful APIs for invoice processing and business profile management, Clerk-based authentication, modular dashboard and tracking UI, and AI-driven invoice generation for faster workflows.",
+    image: "/projects/image.png",
+    tags: ["React", "Vite", "Node.js", "Express.js", "Clerk", "AI"],
+    link: "https://invoice-frontend-steel.vercel.app",
     github: "#",
   },
   {
@@ -17,6 +17,24 @@ const projects = [
     image: "/projects/project2.png",
     tags: ["TypeScript", "Next.js", "Tailwind", "SaaS"],
     link: "https://dentaljiyaproject.vercel.app/",
+    github: "#",
+  },
+  {
+    title: "AureaSplit",
+    description:
+      "A Web3 expense-splitting dApp with Ethereum wallet integration and wallet-based authentication. Built using Solidity smart contracts to securely create and settle shared expenses, with async blockchain transaction handling, status tracking, and robust user feedback.",
+    image: "/projects/img-2.png",
+    tags: ["Solidity", "Web3", "Ethereum", "dApp", "Smart Contracts"],
+    link: "https://aurea-split-jiya-kukreja-fintech.vercel.app",
+    github: "#",
+  },
+  {
+    title: "Raahi",
+    description:
+      "A comprehensive taxi booking application built with MERN stack, featuring real-time ride tracking, user authentication, and seamless booking experience.",
+    image: "/projects/project1.png",
+    tags: ["MongoDB", "Express", "React", "Node.js"],
+    link: "#",
     github: "#",
   },
 ];

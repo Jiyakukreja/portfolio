@@ -41,6 +41,8 @@ const skillCategories = [
       { name: "VS Code", level: 95 },
       { name: "Postman", level: 85 },
       { name: "Vercel/Netlify", level: 80 },
+      { name: "Solidity", level: 75 },
+      { name: "Web3", level: 75 },
     ],
   },
 ];

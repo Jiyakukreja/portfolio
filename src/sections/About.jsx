@@ -40,38 +40,28 @@ export const About = () => {
             </div>
 
             <h2 className="text-4xl md:text-5xl font-bold leading-tight animate-fade-in animation-delay-100 text-secondary-foreground">
-              Building the future,
-              <span className="font-serif italic font-normal text-white">
-                {" "}
-                one component at a time.
-              </span>
+              Building modern, scalable digital experiences.
             </h2>
 
             <div className="space-y-4 text-muted-foreground animate-fade-in animation-delay-200">
               <p>
-                I'm a Computer Science Engineering student at Chitkara University,
-                passionate about building full-stack web applications. My journey
-                started with curiosity about how technology shapes our world, and
-                it has evolved into hands-on experience with modern development tools.
+                I'm a B.E. Computer Science Engineering student at Chitkara University
+                (2023–2027) with a CGPA of 8.55, currently based in Chandigarh.
+                I build full-stack web applications and enjoy solving real-world problems with scalable design.
               </p>
               <p>
-                I specialize in React.js, Node.js, and Spring Boot, creating
-                end-to-end solutions from responsive frontends to scalable backends.
-                I work with Java, JavaScript/TypeScript, and databases like MySQL
-                and MongoDB to build real-world applications.
+                I specialize in React.js, Next.js, Node.js, and Spring Boot — creating end-to-end
+                solutions from responsive frontends to robust backends. I work primarily with Java, JavaScript/TypeScript,
+                and Python, and databases such as MySQL, PostgreSQL, and MongoDB.
               </p>
               <p>
-                As an Open Source Contributor at GirlScript Summer of Code and
-                Campus Ambassador at Internshala, I actively engage with the
-                developer community while continuously learning and growing my skills.
+                I also have experience building AI/ML-powered systems — RAG-based retrieval pipelines, multi-agent recommendation flows, and semantic search backends (for example, Clara AI). I contribute to open source projects and work on performance and scalability improvements.
               </p>
             </div>
 
             <div className="glass rounded-2xl p-6 glow-border animate-fade-in animation-delay-300">
               <p className="text-lg font-medium italic text-foreground">
-                "My goal is to build modern, scalable web applications that solve
-                real problems — combining clean code, user-centric design, and
-                continuous learning to create impactful digital solutions."
+                I build scalable, maintainable applications with a focus on performance and real-world impact.
               </p>
             </div>
           </div>

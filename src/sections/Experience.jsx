@@ -1,38 +1,38 @@
 const experiences = [
   {
     period: "Aug 2025 — Sept 2025",
-    role: "Full Stack Developer Intern",
-    company: "SkillCraft Technology",
+    role: "Software Development Intern",
+    company: "Skillcraft Technology",
     description:
-      "Developed and deployed full-stack web applications using modern technologies. Built responsive user interfaces with React.js and implemented robust backend services with Node.js and Spring Boot.",
-    technologies: ["React.js", "Node.js", "Spring Boot", "MySQL", "MongoDB"],
+      "Built and integrated REST APIs, contributed to frontend features, and improved debugging workflows in an agile environment. Automated repetitive internal processes to reduce manual effort by ~30% and improved application reliability and responsiveness.",
+    technologies: ["Java", "Spring Boot", "React.js", "Postman", "Git", "AI/ML"],
+    current: false,
+  },
+  {
+    period: "Oct 2025 — Feb 2026",
+    role: "Open Source Contributor",
+    company: "GirlScript Summer of Code",
+    description:
+      "Resolved real-world backend issues, optimized existing features, and participated in performance-focused peer reviews. Worked with Elasticsearch and Node.js to optimize queries and reduce search response latency by ~20% while improving backend scalability and maintainability.",
+    technologies: ["JavaScript", "Node.js", "Elasticsearch", "Git", "GitHub", "AI/ML"],
     current: false,
   },
   {
     period: "2024",
     role: "Semi-Finalist",
-    company: "Scaler Coding Competition",
+    company: "Scaler National Coding League",
     description:
-      "Achieved semi-finalist position in the highly competitive Scaler Coding Competition, demonstrating strong problem-solving skills and algorithmic thinking among participants from across the country.",
-    technologies: ["Data Structures", "Algorithms", "Problem Solving"],
+      "Reached Top 100 out of 5,275 teams nationwide, demonstrating strong problem-solving and algorithmic skills.",
+    technologies: ["Data Structures", "Algorithms"],
     current: false,
-  },
-  {
-    period: "2024 — Present",
-    role: "Open Source Contributor",
-    company: "GirlScript Summer of Code",
-    description:
-      "Contributing to open-source projects, collaborating with developers worldwide, and improving coding skills through real-world project contributions. Actively participating in code reviews and community discussions.",
-    technologies: ["JavaScript", "React", "Git", "GitHub"],
-    current: true,
   },
   {
     period: "2024 — Present",
     role: "Campus Ambassador",
     company: "Internshala",
     description:
-      "Representing Internshala on campus, organizing events and workshops to help students discover internship opportunities. Building connections between students and the tech industry.",
-    technologies: ["Community Building", "Event Management", "Networking"],
+      "Representing Internshala on campus, organizing events and workshops to help students discover internship opportunities and build industry connections.",
+    technologies: ["Community Building", "Event Management"],
     current: true,
   },
 ];

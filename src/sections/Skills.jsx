@@ -34,6 +34,19 @@ const skillCategories = [
     ],
   },
   {
+    title: "AI & Machine Learning",
+    icon: Globe,
+    skills: [
+      { name: "RAG / Retrieval", level: 85 },
+      { name: "LLM Applications", level: 80 },
+      { name: "Vector Databases (Pinecone)", level: 80 },
+      { name: "Python", level: 85 },
+      { name: "FastAPI", level: 80 },
+      { name: "OpenAI / Claude APIs", level: 80 },
+      { name: "XGBoost / Anomaly Detection", level: 70 },
+    ],
+  },
+  {
     title: "Tools & Others",
     icon: Code2,
     skills: [

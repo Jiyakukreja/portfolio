@@ -25,6 +25,11 @@ const skills = [
   "Docker",
   "Tailwind CSS",
   "REST APIs",
+  "AI/ML",
+  "RAG",
+  "LLMs",
+  "Pinecone",
+  "FastAPI",
   "Responsive Design",
 ];
 
@@ -111,26 +116,22 @@ export const Hero = () => {
             {/* Headline */}
             <div className="space-y-4">
               <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold leading-tight animate-fade-in animation-delay-100">
-                Building <span className="text-primary glow-text">modern</span>
+                Building modern web solutions
                 <br />
-                web solutions
-                <br />
-                <span className="font-serif italic font-normal text-white">
+                <span className="font-serif italic font-normal text-primary">
                   with purpose.
                 </span>
               </h1>
               <p className="text-lg text-muted-foreground max-w-lg animate-fade-in animation-delay-200">
-                Hi, I'm <span className="text-2xl font-bold text-primary glow-text">Jiya Kukreja</span> — a Computer Science student at Chitkara University
-                and a passionate full-stack developer. I build end-to-end web applications
-                using React, Node.js, Spring Boot, and modern technologies.
+                Hi, I'm <span className="text-2xl font-bold text-primary glow-text">Jiya Kukreja</span> — a Computer Science student at Chitkara University and a full-stack developer. I build end-to-end web applications and AI/ML-enabled systems using React, Node.js, Spring Boot, and modern tooling.
               </p>
             </div>
 
             {/* CTAs */}
             <div className="flex flex-wrap gap-4 animate-fade-in animation-delay-300">
-              <a href="#contact">
+              <a href="http://localhost:5173/#contact">
                 <Button size="lg">
-                  Contact Me <ArrowRight className="w-5 h-5" />
+                  Let's Connect <ArrowRight className="w-5 h-5" />
                 </Button>
               </a>
               <AnimatedBorderButton onClick={handleResumeDownload}>

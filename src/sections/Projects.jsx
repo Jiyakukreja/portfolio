@@ -2,6 +2,15 @@ import { ArrowUpRight, Github } from "lucide-react";
 import { AnimatedBorderButton } from "@/components/AnimatedBorderButton";
 const projects = [
   {
+    title: "Clara AI",
+    description:
+      "Dermatology RAG & multi-agent recommendation system providing contextual skincare recommendations and product discovery. Built with Python, FastAPI, Pinecone, and Gemini/OpenAI APIs with RAG-based multi-agent workflows and semantic search for high-quality recommendations.",
+    image: "/projects/clara-ai.png",
+    tags: ["Python", "FastAPI", "Pinecone", "RAG", "AI", "Vector DB"],
+    link: "https://clara-skincare-rag-model.vercel.app/",
+    github: "#",
+  },
+  {
     title: "Invoice AI",
     description:
       "A scalable invoice management system built with React (Vite), Node.js, and Express.js. It includes RESTful APIs for invoice processing and business profile management, Clerk-based authentication, modular dashboard and tracking UI, and AI-driven invoice generation for faster workflows.",
@@ -15,7 +24,7 @@ const projects = [
     description:
       "A SaaS application for dental practice management with appointment scheduling, patient records, and analytics dashboard. Built with modern technologies for optimal performance.",
     image: "/projects/project2.png",
-    tags: ["TypeScript", "Next.js", "Tailwind", "SaaS"],
+    tags: ["TypeScript", "Next.js", "Tailwind", "SaaS", "AI"],
     link: "https://dentaljiyaproject.vercel.app/",
     github: "#",
   },
@@ -33,7 +42,7 @@ const projects = [
     description:
       "A comprehensive taxi booking application built with MERN stack, featuring real-time ride tracking, user authentication, and seamless booking experience.",
     image: "/projects/project1.png",
-    tags: ["MongoDB", "Express", "React", "Node.js"],
+    tags: ["MongoDB", "Express", "React", "Node.js", "AI"],
     link: "#",
     github: "#",
   },
